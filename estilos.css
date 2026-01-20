@@ -1,0 +1,211 @@
+/* 1. VARIABLES Y CONFIGURACIÓN BASE */
+:root {
+    --primario: #5d4037; /* Marrón tierra artístico */
+    --secundario: #f4f1ea; /* Crema suave para fondos */
+    --acento: #8d6e63;
+    --texto: #2c2c2c;
+    --blanco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    line-height: 1.6;
+    color: var(--texto);
+    background-color: var(--blanco);
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Playfair Display', serif;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 20px;
+}
+
+/* ACTUALIZACIÓN DEL HEADER */
+header {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                url('img/header-fondo.jpg') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    
+    /* ESTA LÍNEA SOLUCIONA EL PROBLEMA: */
+    padding-top: 80px; 
+}
+
+/* NAVEGACIÓN FLOTANTE CORREGIDA */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    
+    /* ESTO HACE QUE EL MENÚ FLOTE */
+    position: fixed; 
+    top: 0;
+    width: 100%;
+    z-index: 1000; /* Asegura que esté por encima de todo */
+    
+    /* Fondo con desenfoque para un toque moderno y artístico */
+    background-color: rgba(0, 0, 0, 0.6); 
+    backdrop-filter: blur(8px); 
+    transition: background-color 0.3s ease;
+}
+
+/* Ajuste para que el logo y links no se vean tan grandes al flotar */
+.logo {
+    color: white;
+    font-size: 1.4rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav ul li a:hover {
+    color: var(--secundario);
+}
+
+/* 4. CONTENIDO DEL TÍTULO (HERO CONTENT) */
+.hero-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    margin-bottom: 15px;
+    max-width: 800px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+/* 5. SECCIONES (Sobre mí, Taller, Galería) */
+.flex-row {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap; /* Para que en móviles se ponga uno abajo de otro */
+}
+
+.text-col, .img-col {
+    flex: 1;
+    min-width: 300px;
+}
+
+.bg-light {
+    background-color: var(--secundario);
+}
+
+.text-center { text-align: center; }
+
+img {
+    max-width: 100%;
+    border-radius: 4px;
+}
+
+/* 6. GRID DEL TALLER Y GALERÍA */
+.grid-taller {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.galeria-grid img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; /* Mantiene la proporción sin deformar */
+    transition: 0.4s ease;
+}
+
+.galeria-grid img:hover {
+    filter: brightness(0.8);
+    transform: translateY(-5px);
+}
+
+/* 7. BOTÓN Y FOOTER */
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    background: var(--acento);
+    color: white;
+    text-decoration: none;
+    margin-top: 25px;
+    border-radius: 2px;
+}
+
+footer {
+    background: var(--primario);
+    color: white;
+    padding: 80px 20px;
+}
+
+.socials { margin: 20px 0; }
+.copyright { font-size: 0.8rem; opacity: 0.6; margin-top: 30px; }
+
+.swiper {
+    width: 100%;
+    padding: 50px 0;
+}
+
+.swiper-slide {
+    transition: 0.5s;
+    filter: blur(4px); /* Blureadas por defecto */
+    transform: scale(0.8);
+}
+
+.swiper-slide-active {
+    filter: blur(0); /* La actual sin blur */
+    transform: scale(1.1); /* Un poco más grande */
+    z-index: 2;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}

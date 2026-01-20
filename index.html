@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller de Arte | Lic. en Artes Visuales</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header id="inicio">
+        <nav>
+            <div class="logo">Estudio de Arte</div>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#taller">El Taller</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="hero-content">
+            <h1>Explora tu creatividad a través del trazo</h1>
+            <p>Talleres de dibujo y pintura técnica y experimental.</p>
+            
+        </div>
+    </header>
+
+    <section id="sobre-mi" class="container">
+        <div class="flex-row">
+            <div class="text-col">
+                <h2>La Artista</h2>
+                <p>Hola, soy Licenciada en Artes Visuales con más de 10 años de experiencia en la exploración del color y la forma. Mi objetivo es acompañarte en tu proceso creativo, brindándote herramientas técnicas desde una mirada académica y sensible.</p>
+            </div>
+            <div class="img-col">
+                <img src="img/perfil-licenciada.jpg" alt="Licenciada en Artes trabajando">
+            </div>
+        </div>
+    </section>
+
+    <section id="taller" class="bg-light">
+        <div class="container">
+            <h2 class="text-center">Taller de Dibujo y Pintura</h2>
+            <div class="grid-taller">
+                <div class="card">
+                    <img src="img/taller-pintura.jpg" alt="Materiales de pintura">
+                    <h3>Iniciación y Perfeccionamiento</h3>
+                    <p>Clases personalizadas para todos los niveles. Trabajamos óleo, acrílico, acuarela y técnicas de dibujo clásico.</p>
+                </div>
+                <div class="galeria-simple">
+                    <img src="img/galeria-1.jpg" alt="Obra de arte 1">
+                    <img src="img/galeria-2.jpg" alt="Obra de arte 2">
+                </div>
+            </div>
+        </div>
+    </section>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+<section id="galeria" class="container">
+    <h2 class="text-center">Explora la Galería</h2>
+    <div class="swiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="img/galeria-1.jpg" alt="Obra 1"></div>
+            <div class="swiper-slide"><img src="img/galeria-2.jpg" alt="Obra 2"></div>
+            <div class="swiper-slide"><img src="img/galeria-3.jpg" alt="Obra 3"></div>
+            <div class="swiper-slide"><img src="img/galeria-4.jpg" alt="Obra 4"></div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  const swiper = new Swiper('.swiper', {
+    loop: true,
+    centeredSlides: true,
+    slidesPerView: 1.5, // Permite ver parte de la anterior y siguiente
+    spaceBetween: 30,
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+  });
+</script>
+    <footer id="contacto">
+        <div class="container text-center">
+            <h2>Comienza hoy tu camino artístico</h2>
+            <p>¿Tienes dudas? Escríbeme y reserva tu lugar en el taller.</p>
+            <p><strong>Email:</strong> contacto@estudiorearte.com</p>
+            <div class="socials">
+                <p>Instagram | Facebook</p>
+            </div>
+            <p class="copyright">&copy; 2026 Estudio de Arte. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
